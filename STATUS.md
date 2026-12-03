@@ -1,11 +1,11 @@
 # Estado de las apps
 
-Última verificación: **2026-12-02** (UTC)
+Última verificación: **2026-12-03** (UTC)
 
 | Plataforma | Proyecto | Estado |
 |---|---|---|
 | Streamlit | bcrp-inflation-forecast | ✅ OK |
 | Streamlit | unofficial-livecounts-api | ✅ OK |
 | Supabase | dental-clinic-web | ✅ latido escrito por Postgres |
-| Supabase | entrenador-admision | ✅ lectura REST de exam_profiles (respaldo: falta DSN) |
+| Supabase | entrenador-admision | ❌ error: ConnectionError |
 | Supabase | tiza | ✅ latido escrito por Postgres |
