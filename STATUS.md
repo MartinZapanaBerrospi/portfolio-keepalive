@@ -1,6 +1,6 @@
 # Estado de las apps
 
-Última verificación: **2026-12-05** (UTC)
+Última verificación: **2026-12-06** (UTC)
 
 | Plataforma | Proyecto | Estado |
 |---|---|---|
