@@ -5,7 +5,7 @@
 | Plataforma | Proyecto | Estado |
 |---|---|---|
 | Streamlit | bcrp-inflation-forecast | ✅ OK |
-| Streamlit | unofficial-livecounts-api | ✅ OK |
+| Streamlit | unofficial-livecounts-api | ❌ no cargó a tiempo |
 | Supabase | dental-clinic-web | ✅ latido escrito por Postgres |
 | Supabase | entrenador-admision | ❌ error: ConnectionError |
 | Supabase | tiza | ✅ latido escrito por Postgres |
