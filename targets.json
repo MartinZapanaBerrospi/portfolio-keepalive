@@ -16,7 +16,7 @@
       "url_env": "DENTAL_SUPABASE_URL",
       "key_env": "DENTAL_SUPABASE_ANON_KEY",
       "table": "doctors",
-      "paused": "INACTIVE en Supabase desde ~2026-12-12 (límite de 2 proyectos gratuitos: tiza y gumi-b2b activos)"
+      "paused": "pausado desde ~2026-12-12; decisión 2026-12-18: se mantienen tiza y gumi-b2b (límite de 2 proyectos gratuitos)"
     },
     {
       "name": "entrenador-admision",
