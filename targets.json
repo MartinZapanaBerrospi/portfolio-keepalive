@@ -15,18 +15,24 @@
       "dsn_env": "DENTAL_DATABASE_URL",
       "url_env": "DENTAL_SUPABASE_URL",
       "key_env": "DENTAL_SUPABASE_ANON_KEY",
-      "table": "doctors"
+      "table": "doctors",
+      "paused": "INACTIVE en Supabase desde ~2026-12-12 (límite de 2 proyectos gratuitos: tiza y gumi-b2b activos)"
     },
     {
       "name": "entrenador-admision",
       "dsn_env": "ENTRENADOR_DATABASE_URL",
       "url_env": "ENTRENADOR_SUPABASE_URL",
       "key_env": "ENTRENADOR_SUPABASE_SECRET_KEY",
-      "table": "exam_profiles"
+      "table": "exam_profiles",
+      "paused": "pausado por inactividad desde ~2026-12-03 (otra cuenta de Supabase); reanudar en el panel"
     },
     {
       "name": "tiza",
       "dsn_env": "TIZA_DATABASE_URL"
+    },
+    {
+      "name": "gumi-b2b",
+      "dsn_env": "GUMI_DATABASE_URL"
     }
   ]
 }

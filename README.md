@@ -74,6 +74,11 @@ python -m venv .venv
 - 2026-11-22: `riskpredictor-xai` (proyecto RiskPredictor-RPA) se pausó a propósito para dejar
   lugar a `tiza` (límite de 2 proyectos gratuitos activos) y salió de `targets.json`. Para volver a
   usarlo hay que pausar otro proyecto, reanudarlo en el panel y registrarlo aquí de nuevo.
+- Un proyecto pausado a propósito se marca en `targets.json` con `"paused": "<motivo>"`: sale como
+  `SKIP` en vez de `FAIL`, así el workflow no manda correos de "Run failed". Al reanudarlo en el
+  panel, basta con borrar esa clave.
+- 2026-12-18: `dental-clinic-web` (INACTIVE desde ~12-dic, al crear `gumi-b2b`) y
+  `entrenador-admision` (pausado por inactividad ~3-dic, otra cuenta) quedaron con `paused`.
 
 ## Límites de los planes gratuitos implicados
 

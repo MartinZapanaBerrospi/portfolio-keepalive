@@ -119,6 +119,10 @@ def supabase_rest_read(url, key, table):
 
 
 def check_supabase(target):
+    # Proyecto pausado a propósito (p. ej. por el límite de 2 proyectos gratuitos activos):
+    # se deja registrado para reactivarlo quitando "paused", pero no se consulta ni falla.
+    if target.get("paused"):
+        return f"pausado: {target['paused']}", None
     dsn = os.getenv(target.get("dsn_env", ""))
     if dsn:
         return supabase_postgres_ping(dsn)
